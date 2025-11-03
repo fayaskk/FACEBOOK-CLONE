@@ -1,0 +1,123 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #d9dfeb;
+}
+
+#bluebar {
+  margin: 0;
+  height: 50px;
+  background-color: #3386da;
+  color: #d9dfeb;
+  
+  
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+}
+
+
+.logo {
+  color: #fff;
+  font-size: 35px;
+  font-weight: bold;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  margin-right: 20px; 
+}
+
+#searchbar {
+  width: 400px;
+  height: 25px;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  font-size: 16px;
+  margin-left: 35px;
+}
+#image{
+    width: 800px;
+    margin-top: -400px;
+    height: 414;;
+}
+#image2{
+    float: left;
+    position: absolute;
+    width: 225px;
+    height: 200px;
+    margin-top: -215px;
+    margin-left: -505px;
+    border-radius: 50%;
+    border-width: 3px;
+    border:solid;
+    border-color: #fff;
+}
+#friendslist{
+  width: 265px;
+  display: inline;
+  float: right;
+  margin-right: 1079px;
+  background-color: #fff;
+}
+#profilepic{
+  width: 75px;
+  float: left;
+  margin-top: 50px;
+  margin-left: -1254px;
+}
+#first-user{
+ margin-left: -1167px;
+ margin-top: 50px;
+ padding-top: 3px;
+}
+#friends2{
+  height: 100px;
+  margin-top: -255px;
+}
+#profilepic2{
+  width:90px;
+}
+#friends2{
+   margin-top: -90px;
+   height: 100px;
+   margin-top: -265px;
+}
+#second-user{
+  margin-top: x;
+  margin-left: x;
+}
+#friends3{
+  height: 90px;
+    width: 186px;
+}
+#profilepic3{
+   width:75px;
+}
+.text-area{
+  margin-left:300px;
+    margin-top: -295px;
+}
+#text-area{
+width: 500px;
+height: 150px;
+}
+#post{
+    float: inline-end;
+    margin-right: 461px;
+}
+#post-button{
+  width: 100px;
+    height: 30px;
+    background-color: #3386da;
+    color: #fff;
+    border-radius: 30px;
+    border: none;
+}
+.post{
+  margin-left: 300px;
+  width: 800px;
+  height: 210px;
+  background-color:#fff;
+}
+#profilepic-post{
+  width: 75px;
+}
